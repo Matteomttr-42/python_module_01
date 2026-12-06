@@ -1,16 +1,14 @@
 class Plant:
     def __init__(self, name: str, height: int, age: int) -> None:
-        self.name: str = name
+        self.name: str = name.capitalize()
         self.height: int = height
         self.age: int = age
 
     def __str__(self) -> str:
-        nameCapitalize: str = self.name.capitalize()
-        return f"{nameCapitalize}: {self.height}cm, {self.age} days old."
+        return f"{self.name}: {self.height}cm, {self.age} days old."
 
     def show(self) -> None:
-        nameCapitalize: str = self.name.capitalize()
-        print(f"{nameCapitalize}: {self.height}cm, {self.age} days old")
+        print(f"{self.name}: {self.height}cm, {self.age} days old")
 
 
 def main() -> None:

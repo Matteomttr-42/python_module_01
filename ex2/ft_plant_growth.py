@@ -1,16 +1,11 @@
 class Plant:
     def __init__(self, name: str, height: float, age: int) -> None:
-        self.name: str = name
+        self.name: str = name.capitalize()
         self.height: float = round(height)
         self.plantAge: int = age
 
     def __str__(self) -> str:
-        nameCapitalize: str = self.name.capitalize()
-        return f"{nameCapitalize}: {self.height}cm, {self.plantAge} days old."
-
-    def show(self) -> None:
-        nameCapitalize: str = self.name.capitalize()
-        print(f"{nameCapitalize}: {self.height}cm, {self.plantAge} days old")
+        return f"{self.name}: {self.height}cm, {self.plantAge} days old."
 
     def grow(self, growLevel: float) -> None:
         self.height = round(self.height + growLevel)
@@ -30,7 +25,7 @@ def main() -> None:
         rose.grow(growMesure)
         growMesure += growMesure
         rose.age()
-        rose.show()
+        print(rose)
     print(f"Growth this week: {growMesure}cm")
 
 
