@@ -1,4 +1,4 @@
-def ft_garden_intro(name: str, height: int, age: int):
+def main(name: str, height: int, age: int) -> None:
     print("=== Welcome to My Garden ===")
     print(f"Plant: {name.capitalize()}")
     print(f"Height: {height}cm")
@@ -8,4 +8,4 @@ def ft_garden_intro(name: str, height: int, age: int):
 
 
 if __name__ == "__main__":
-    ft_garden_intro("Rose", 25, 30)
+    main("Rose", 25, 30)
