@@ -35,7 +35,7 @@ class Plant:
             print("Height update rejected")
         else:
             self._height = height
-            print(f"Height updated: {self._height} days")
+            print(f"Height updated: {self._height}cm")
 
     def get_height(self) -> float:
         return self._height
