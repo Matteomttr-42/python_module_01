@@ -116,4 +116,4 @@ able to explain every line during the evaluation.
 
 ## Author
 
-`Matteo` – `mamatter`
+[Matteomttr](github.com/Matteomttr) – `mamatter`
