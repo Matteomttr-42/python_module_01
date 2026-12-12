@@ -1,4 +1,4 @@
-*This project has been created as part of the curriculum by `mamatter`.*
+*This project has been created as part of the curriculum by mamatter.*
 
 # Code Cultivation
 
