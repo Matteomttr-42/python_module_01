@@ -6,7 +6,7 @@ class Plant:
         if (height < 0):
             print(f"{self._name}: Error, height can't be negative")
         else:
-            self._height = round(height)
+            self._height = round(height, 1)
         if (age < 0):
             print(f"{self._name}: Error, height can't be negative")
         else:
@@ -16,7 +16,7 @@ class Plant:
         return f"{self._name}: {self._height}cm, {self._plantAge} days old."
 
     def grow(self, growLevel: float) -> None:
-        self._height = round(self._height + growLevel)
+        self._height = round(self._height + growLevel, 1)
 
     def age(self) -> None:
         self._plantAge += 1
@@ -34,8 +34,8 @@ class Plant:
             print(f"{self._name}: Error, height can't be negative")
             print("Height update rejected")
         else:
-            self._height = height
-            print(f"Height updated: {self._height}cm")
+            print(f"Height updated: {height}cm")
+            self._height = round(float(height), 1)
 
     def get_height(self) -> float:
         return self._height
@@ -47,13 +47,13 @@ class Plant:
 def main() -> None:
     print("=== Garden Security System ===")
     rose = Plant("rose", 15.0, 10)
-    print(f"Plant created: {rose}")
+    print(f"Plant created: {rose}\n")
     rose.set_height(25)
     rose.set_age(30)
     rose.set_height(-10)
     rose.set_age(-20)
-    print(f"Get height: {rose.get_height()}")
-    print(f"Get age: {rose.get_age()}")
+    print(f"\nGet height: {rose.get_height()}")
+    print(f"Get age: {rose.get_age()}\n")
     print(f"Current state: {rose}")
 
 

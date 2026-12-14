@@ -1,14 +1,14 @@
 class Plant:
     def __init__(self, name: str, height: float, age: int) -> None:
         self.name: str = name.capitalize()
-        self.height: float = round(height)
+        self.height: float = round(height, 1)
         self.plantAge: int = age
 
     def __str__(self) -> str:
         return f"{self.name}: {self.height}cm, {self.plantAge} days old."
 
     def grow(self, growLevel: float) -> None:
-        self.height = round(self.height + growLevel)
+        self.height = round(self.height + growLevel, 1)
 
     def age(self) -> None:
         self.plantAge += 1
